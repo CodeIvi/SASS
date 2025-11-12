@@ -1,17 +1,17 @@
-@mixin tablet{
-   @media only screen and (min-width:480px){
+@mixin dispositivo($tamanio){
+   @media only screen and ( min-width: #{$tamanio}){
         @content;
-    
-     }
-}
-
-@mixin desktop{
-    @media only screen and (min-width:780px){
-      @content;
     }
 }
 
-@mixin generarBoton{
+@mixin generarBoton($colorBoton){
     background-color: $colorBoton;
-    padding: 18px;
+    padding: 10px;
+    color: white;
+    border: none;
+
 }
+
+@mixin imagen(){
+}
+

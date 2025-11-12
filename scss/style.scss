@@ -1,30 +1,65 @@
 @import '_variable.scss';
 @import '_mixin.scss';
 
-body{
+*{
+    margin: 0;
+    padding: 0;
+}
+
+
+
+#contenedor{
     max-width: $anchoPagina;
     margin: $centrar;
+    border: 1px solid grey;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: rgb(211, 211, 211)
+
 }
 
 section{
+    border: 1px solid gray;
+    background-color: white;
     display: flex;
     flex-direction: column;
-    @include tablet{
+    @include dispositivo($tablet){
         flex-direction: row;
         flex-wrap: wrap;
-        flex:1 0 calc(100%/2);
-   
-    }
-     @include desktop{
-        flex:1 0 calc(100%/3);
     }
 }
-
 .art{
+    border: 1px solid gray;
     display: flex;
     flex-direction: column;
     align-items: center;
 }
+
+
+img{
+    @include imagen();
+}
+
+
+
+h2{
+    font-size: 15px;
+    padding: 10px;
+}
+
+p{
+    padding: 10px;
+}
+
+span{
+    color: $colorDatos;
+}
+
+button{
+    @include generarBoton($colorBoton);
+}
+
 
 
 

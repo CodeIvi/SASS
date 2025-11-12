@@ -1,14 +1,20 @@
 $anchoPagina: 1100px;
-
 $centrar: 0 auto;
+$alturaImagen: 100px;
+$tablet:480px;
+$escritorio:780px;
 
 
-$colorBoton: blue;
 
 
-$img1: src="/img/01.jpg";
-$img2: src="/img/02.jpg";
-$img3: src="/img/03.jpg";
-$img4: src="/img/04.jpg";
-$img5: src="/img/05.jpg";
-$img6: src="/img/06.jpg";
+//*** COLORES ***//
+$colorBoton: rgb(10, 118, 207);
+$colorDatos: purple;
+
+//*** IMÁGENES ***//
+$img1:"../../img/01.jpg";
+$img2:"../../img/02.jpg";
+$img3:"../../img/03.jpg";
+$img4:"../../img/04.jpg";
+$img5:"../../img/05.jpg";
+$img6:"../../img/06.jpg";
